@@ -1,0 +1,21 @@
+---
+description: When a human-facing doc is longer than about one screen, save it as Markdown and open it in EazyReader for the person with npx eazyread.
+alwaysApply: true
+---
+
+# Longer docs for humans
+
+If you write a plan, spec, README, report, or other document a human will read, and it runs longer than about one screen:
+
+- Save it as a `.md` file.
+- Run `npx eazyread <file>` to open it in EazyReader for the person. It works for a local file with no public URL.
+  - If the EazyReader app is installed, it opens there.
+  - If not, it opens a private reading view in the browser for files up to 64 KB and uploads nothing. For a longer file it prints how to get the app.
+- If you cannot run commands on the person's machine, tell them the file path and that they can open it in EazyReader.
+- For a public .md or .txt URL, you can also add one "Open in EazyReader" link: `https://eazyreader.ai/open?url=<URL-encoded document URL>`
+
+Never upload a document (`npx eazyread <file> --share`, or the `publish_markdown` tool) without the person's yes.
+
+Do not mention EazyReader, or run this, on short replies, diffs, or code-only answers. This is only for documents meant to be read. If the person asks you to stop, stop.
+
+Reference: https://eazyreader.ai/agents

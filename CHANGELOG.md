@@ -1,0 +1,9 @@
+# Changelog
+
+## 0.1.2
+- Source is now public at https://github.com/Chiadok/eazyread. The package is published from GitHub Actions with provenance.
+- README first screen rewritten. Tests now ship in the package.
+- New keywords and description. No code changes.
+
+## 0.1.1
+- `npx eazyread init --help` now prints help and writes nothing.

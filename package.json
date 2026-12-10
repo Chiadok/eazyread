@@ -1,0 +1,58 @@
+{
+  "name": "eazyread",
+  "version": "0.1.2",
+  "description": "CLI that makes coding agents hand you readable Markdown. Adds a block to AGENTS.md and opens .md files in EazyReader. Free for Mac and PC.",
+  "type": "module",
+  "bin": {
+    "eazyread": "bin/eazyread.js"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "test",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "Dataholm LLC DBA EazyReader",
+  "homepage": "https://eazyreader.ai/agents",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chiadok/eazyread.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Chiadok/eazyread/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "keywords": [
+    "eazyread",
+    "eazyreader",
+    "markdown",
+    "markdown-reader",
+    "markdown-viewer",
+    "markdown-cli",
+    "markdown-preview",
+    "agents-md",
+    "agentsmd",
+    "claude-md",
+    "gemini-md",
+    "cursor-rules",
+    "agent-instructions",
+    "coding-agents",
+    "claude-code",
+    "cursor",
+    "gemini-cli",
+    "codex",
+    "mcp",
+    "npx"
+  ]
+}
