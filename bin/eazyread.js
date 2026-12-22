@@ -81,7 +81,7 @@ Flags for open, link or share:
   --json                          Print a machine-readable result on stdout
 
 EazyReader is free for Mac and PC: ${DOWNLOAD_URL}
-Browser extensions for Chrome and Firefox (no account needed, Safari coming soon): ${EXTENSION_URL}
+Browser extensions for Chrome, Firefox and Safari (no account needed): ${EXTENSION_URL}
 `;
 
 const SETUP_TEXT = `npx skills add Chiadok/eazyreader
@@ -90,7 +90,7 @@ npx -y add-mcp https://eazyreader.ai/mcp -n eazyreader
 
 const NOT_INSTALLED_LINES = [
   `EazyReader is not installed. Get it free for Mac and PC: ${DOWNLOAD_URL}`,
-  `Or open the file with the EazyReader browser extension for Chrome and Firefox. No account needed. Safari coming soon: ${EXTENSION_URL}`,
+  `Or open the file with the EazyReader browser extension for Chrome, Firefox and Safari. No account needed: ${EXTENSION_URL}`,
   "To get a private reading link instead, run: npx eazyread <file> --share",
 ];
 

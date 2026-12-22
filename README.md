@@ -49,7 +49,7 @@ If the EazyReader app is installed, `npx eazyread plan.md` opens the local file 
 
 `npx eazyread plan.md --share` uploads the file to eazyreader.ai and prints a private, unlisted reading link that expires. It asks first. Nothing else in this package uses the network.
 
-EazyReader is free for Mac and PC: https://eazyreader.ai/#download. Browser extensions for Chrome and Firefox: https://eazyreader.ai/extension. Safari is coming soon.
+EazyReader is free for Mac and PC: https://eazyreader.ai/#download. Browser extensions for Chrome, Firefox and Safari: https://eazyreader.ai/extension.
 
 - Site: https://eazyreader.ai
 - Agent setup: https://eazyreader.ai/agents

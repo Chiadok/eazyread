@@ -133,7 +133,7 @@ test("Linux without the app prints the fallback lines and the Linux repo, exit 0
   const code = await run(["plan.md"], h.io);
   assert.equal(code, 0);
   assert.match(h.stdout, /EazyReader is not installed\. Get it free for Mac and PC: https:\/\/eazyreader\.ai\/#download/);
-  assert.match(h.stdout, /Or open the file with the EazyReader browser extension for Chrome and Firefox\. No account needed\. Safari coming soon: https:\/\/eazyreader\.ai\/extension/);
+  assert.match(h.stdout, /Or open the file with the EazyReader browser extension for Chrome, Firefox and Safari\. No account needed: https:\/\/eazyreader\.ai\/extension/);
   assert.match(h.stdout, /npx eazyread <file> --share/);
   assert.match(h.stdout, /https:\/\/github\.com\/Chiadok\/eazyreader-linux/);
   fs.rmSync(dir, { recursive: true, force: true });
