@@ -1,6 +1,6 @@
 {
   "name": "eazyread",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "CLI that makes coding agents hand you readable Markdown. Adds a block to AGENTS.md and opens .md files in EazyReader. Free for Mac and PC.",
   "type": "module",
   "bin": {

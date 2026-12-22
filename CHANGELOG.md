@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.4
+- Republished from GitHub Actions so the npm page shows the provenance badge. No code changes.
+
 ## 0.1.3
 - The browser extension line now says Chrome, Firefox and Safari, matching eazyreader.ai (Safari is live).
 
